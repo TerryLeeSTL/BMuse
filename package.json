@@ -1,0 +1,33 @@
+{
+  "name": "bmuse-impl",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Reference implementation of NIP-BM (₿Muse paid music on Nostr)",
+  "type": "module",
+  "bin": {
+    "bmuse": "./bin/bmuse"
+  },
+  "scripts": {
+    "test": "node --import tsx --test --test-concurrency=1 test/*.test.ts",
+    "typecheck": "tsc -p .",
+    "vectors": "tsx scripts/gen-vectors.ts",
+    "demo": "bash scripts/demo.sh",
+    "bmuse": "tsx src/cli.ts"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@noble/curves": "^2.4.0",
+    "@noble/hashes": "^2.4.0",
+    "@scure/base": "^2.4.0",
+    "bolt11": "^1.4.2",
+    "commander": "^15.1.0",
+    "nostr-tools": "^2.26.1",
+    "ws": "^8.23.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@types/ws": "^8.18.2",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}

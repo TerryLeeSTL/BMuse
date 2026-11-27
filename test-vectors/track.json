@@ -1,0 +1,78 @@
+{
+  "coordinate": "36787:6c9c0c7b0306d404835bb70c476bdacee520ef62a6abf473d1d425f48733199a:summer-nights",
+  "event": {
+    "kind": 36787,
+    "created_at": 1739318400,
+    "content": "My new single is out. Preview free, 21000 sats for the full track.",
+    "tags": [
+      [
+        "d",
+        "summer-nights"
+      ],
+      [
+        "title",
+        "Summer Nights"
+      ],
+      [
+        "artist",
+        "The Waves"
+      ],
+      [
+        "url",
+        "https://blossom.example.com/1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f.mp3"
+      ],
+      [
+        "duration",
+        "214"
+      ],
+      [
+        "released",
+        "2025-02-12"
+      ],
+      [
+        "t",
+        "music"
+      ],
+      [
+        "license",
+        "All Rights Reserved"
+      ],
+      [
+        "price",
+        "21000",
+        "SAT"
+      ],
+      [
+        "imeta",
+        "url https://blossom.example.com/204d096c0814d03f09bee3a1afe947561fab57dab7c99c6a5666a62ceafa0600.bin",
+        "m audio/flac",
+        "x 204d096c0814d03f09bee3a1afe947561fab57dab7c99c6a5666a62ceafa0600",
+        "encryption aes-256-gcm"
+      ],
+      [
+        "seller",
+        "9470eb81406459e77520bd3fe318c1846300fa5956a6d3d626b9d0dfde8bc40a",
+        "wss://relay.example.com"
+      ],
+      [
+        "zap",
+        "6c9c0c7b0306d404835bb70c476bdacee520ef62a6abf473d1d425f48733199a",
+        "wss://relay.example.com",
+        "9"
+      ],
+      [
+        "zap",
+        "8a3d6b6e18ea6f32b43d81bcb1d7a7cdfcd4061f7c26a80fd59e57be932a8afc",
+        "wss://relay.example.com",
+        "1"
+      ],
+      [
+        "alt",
+        "Music track: Summer Nights by The Waves (paid, preview available)"
+      ]
+    ],
+    "pubkey": "6c9c0c7b0306d404835bb70c476bdacee520ef62a6abf473d1d425f48733199a",
+    "id": "ec90f1dc2d86ad6d5189ddc566b014d1ca565db7727e736819fc1b8399b02635",
+    "sig": "0bff595bc47515a7accb486575587a56cd30f55deda42ebba27d81db3f027360f2e1d0d13886c149ad4a81b165474d351c66803a83ec236d10d3ea09c5d6af83"
+  }
+}

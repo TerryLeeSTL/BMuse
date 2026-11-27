@@ -1,0 +1,38 @@
+{
+  "artist": {
+    "sk": "eda2018cb96de94223e24fc75c9dff9b560723a8cda15dc404a690231a3ecb8f",
+    "pk": "6c9c0c7b0306d404835bb70c476bdacee520ef62a6abf473d1d425f48733199a"
+  },
+  "producer": {
+    "sk": "dfad2ab11138adc9805529fd0804d398524e40a7b7155beee696d32f24c83d2a",
+    "pk": "8a3d6b6e18ea6f32b43d81bcb1d7a7cdfcd4061f7c26a80fd59e57be932a8afc"
+  },
+  "seller": {
+    "sk": "bfff540fb5a2b861f74d630a60c4f4035e05c62e034fd435338863cb9243df47",
+    "pk": "9470eb81406459e77520bd3fe318c1846300fa5956a6d3d626b9d0dfde8bc40a"
+  },
+  "buyer": {
+    "sk": "a4f8b8bdeca8cbd4f837c159abcc69b9f116853449caba76434a466a8e0a7a50",
+    "pk": "ff0fb49c0aaf8e16c2b20d6f300bd55f9630f0c7cc70d4fd0105dafe24752f94"
+  },
+  "artist-lnurl": {
+    "sk": "bcd64aa4dc807ee512d21b64946ce4efe69ea9b8cf559ebc5e572a7e32f0c8f2",
+    "pk": "4b13524c795a45c02ea1a4c18dc9839a515f62d157f3491fbec48c16d5d9cd26"
+  },
+  "producer-lnurl": {
+    "sk": "5362f555fada5e57512e9231cf1d95f1229c185271ee932bba6fe56f7599579d",
+    "pk": "8262a92eaf9072b6d3c910017a39747e7ce782dd55e0453b9a05ad1bec0ab40f"
+  },
+  "attacker": {
+    "sk": "8a8a852f7d66ab5741e9ba6ca76d236c3fbf22ec237af032d03be54f3cb7b5bc",
+    "pk": "179e7577688f662800ae7ab81a03421fc0588e4e857eecf319ee6b8fb0255b9d"
+  },
+  "ephemeral": {
+    "sk": "365b8192b5ce2b877ced0c5da4ca52b198c5542546ab30fafbea295d4f7cb2ca",
+    "pk": "58ac5ed2819cc6f93a4d60aca7c0ede366e5327da376b0269feb55d7af29cb4f"
+  },
+  "ln-node": {
+    "sk": "67ab200083e70ecd77b0fde52924edd5355d3f7964388492e1cf17c1f03049cc",
+    "pk": "6be628e8eb65b51b53c3701ccf6fac34ea6306abe2573a1b0f19695d49e47a73"
+  }
+}

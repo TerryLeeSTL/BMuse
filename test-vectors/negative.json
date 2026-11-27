@@ -1,0 +1,162 @@
+[
+  {
+    "name": "underpayment",
+    "expect": "pending (1000 of 21000 sats) — no grant",
+    "receipt": {
+      "kind": 9735,
+      "created_at": 1739318701,
+      "content": "",
+      "tags": [
+        [
+          "p",
+          "6c9c0c7b0306d404835bb70c476bdacee520ef62a6abf473d1d425f48733199a"
+        ],
+        [
+          "a",
+          "36787:6c9c0c7b0306d404835bb70c476bdacee520ef62a6abf473d1d425f48733199a:summer-nights"
+        ],
+        [
+          "P",
+          "ff0fb49c0aaf8e16c2b20d6f300bd55f9630f0c7cc70d4fd0105dafe24752f94"
+        ],
+        [
+          "bolt11",
+          "lnbcrt10u1pn6hedvpp5s2c3qaa8mnglfm4wrzutfgfmzvyqm3ehdqfp44nd0ph2fzxclnpqhp5lngau5nq5rq7sn0nqnlc9x746uueevz8yq7njgfaatxxkk3dl2fsxqrrsscqpfp5x3n5c3j0rkwlyxns3yxm4a8sd28v3y0jt00mc0jjzj778z58dqq85kjztsru8pdxhg9npcq3tdgthzmaxwe6ufuzqk7t6ncvsfgrcq2u8nqx"
+        ],
+        [
+          "description",
+          "{\"kind\":9734,\"created_at\":1739318600,\"content\":\"\",\"tags\":[[\"relays\",\"wss://relay.example.com\"],[\"amount\",\"1000000\"],[\"p\",\"6c9c0c7b0306d404835bb70c476bdacee520ef62a6abf473d1d425f48733199a\"],[\"a\",\"36787:6c9c0c7b0306d404835bb70c476bdacee520ef62a6abf473d1d425f48733199a:summer-nights\"],[\"k\",\"36787\"]],\"pubkey\":\"ff0fb49c0aaf8e16c2b20d6f300bd55f9630f0c7cc70d4fd0105dafe24752f94\",\"id\":\"e1375510d7e63d7bbb5a4a27822708bf0839489eab70f1c0fcf8ca16c72a7361\",\"sig\":\"5bf411facca44fd04b56056cef70da9cb8b8cbd41c2cc4a077f61a9801574d337f2f17ceedf67615d6c99d4d199e057377b3adcb9d2241ac78965b8df9d8f660\"}"
+        ],
+        [
+          "preimage",
+          "627846c899cb8c71aeef2d848551ed087b4196cca5c6b83b2660e4365bf86baf"
+        ]
+      ],
+      "pubkey": "4b13524c795a45c02ea1a4c18dc9839a515f62d157f3491fbec48c16d5d9cd26",
+      "id": "08f11407c9b5871744664f09fa6c0fbb9b8ed026212ecfe139677672ee7766d9",
+      "sig": "10d47cfd609d023d9691dd6f00d5d513000400595a38eed2248a507c0bda572f5e89535753b2fec22c1cf7e88f84377bb0672994551694dbadd092359d311b89"
+    }
+  },
+  {
+    "name": "wrong-a-tag",
+    "expect": "rejected: unknown-track / a-tag",
+    "receipt": {
+      "kind": 9735,
+      "created_at": 1739318701,
+      "content": "",
+      "tags": [
+        [
+          "p",
+          "6c9c0c7b0306d404835bb70c476bdacee520ef62a6abf473d1d425f48733199a"
+        ],
+        [
+          "a",
+          "36787:6c9c0c7b0306d404835bb70c476bdacee520ef62a6abf473d1d425f48733199a:other-track"
+        ],
+        [
+          "P",
+          "ff0fb49c0aaf8e16c2b20d6f300bd55f9630f0c7cc70d4fd0105dafe24752f94"
+        ],
+        [
+          "bolt11",
+          "lnbcrt210u1pn6hedvpp5a3dzjgekfgc5w6kwrfu38dllxg6xycty9q8rha9msql7t8pyup9qhp55rhcs2kxdd8drstz575jf3nc5dwck448hgj6px8ca20nu8wj8zrsxqrrsscqpf9cmrtwey75sf6f0v9myq30eartzy4w9wghlrhgdpmqndmu039prrcy45h634f2dg2s790tqy2w6c9kdnyy2kqxxmym9djzzhta00zsqq7wguph"
+        ],
+        [
+          "description",
+          "{\"kind\":9734,\"created_at\":1739318601,\"content\":\"\",\"tags\":[[\"relays\",\"wss://relay.example.com\"],[\"amount\",\"21000000\"],[\"p\",\"6c9c0c7b0306d404835bb70c476bdacee520ef62a6abf473d1d425f48733199a\"],[\"a\",\"36787:6c9c0c7b0306d404835bb70c476bdacee520ef62a6abf473d1d425f48733199a:other-track\"],[\"k\",\"36787\"]],\"pubkey\":\"ff0fb49c0aaf8e16c2b20d6f300bd55f9630f0c7cc70d4fd0105dafe24752f94\",\"id\":\"c9ebf6dd5edcf9eec19f2006244bdf72ff0cf31d8f1c7719cc3794c03354d81e\",\"sig\":\"467811550027673383451deba7e6c8b5b182dc345a45934907d183e926c8f4b2f69f44536ef00e0b1795cadf368ffbf8a2c7318bddc312af97c5fd6b209ae154\"}"
+        ],
+        [
+          "preimage",
+          "77d3aa755c10068f52e72ed13aa5bd2bda91133af100e08b8750f9586ce9d6b1"
+        ]
+      ],
+      "pubkey": "4b13524c795a45c02ea1a4c18dc9839a515f62d157f3491fbec48c16d5d9cd26",
+      "id": "ec4b191222df6edcb16ea0af41a930334741748e42cf488e2b9e19b5992bf8e4",
+      "sig": "6ec77081981564faf2a0f361c0370b10c12e937560dc98e63fa7792c1262812bf641f60fcec1c3489e3b5cc337a8364a17366dd80f19e4441d82d56096b2e1e8"
+    }
+  },
+  {
+    "name": "wrong-signer",
+    "expect": "rejected: signer (not the artist LNURL nostrPubkey)",
+    "receipt": {
+      "kind": 9735,
+      "created_at": 1739318701,
+      "content": "",
+      "tags": [
+        [
+          "p",
+          "6c9c0c7b0306d404835bb70c476bdacee520ef62a6abf473d1d425f48733199a"
+        ],
+        [
+          "a",
+          "36787:6c9c0c7b0306d404835bb70c476bdacee520ef62a6abf473d1d425f48733199a:summer-nights"
+        ],
+        [
+          "P",
+          "ff0fb49c0aaf8e16c2b20d6f300bd55f9630f0c7cc70d4fd0105dafe24752f94"
+        ],
+        [
+          "bolt11",
+          "lnbcrt210u1pn6hedvpp5w44fh2defg5s20h6fm4jhs4r7mmkjqe4kaxnrsxf75reg6xhkefshp524v95ckxwvujuum730gv90qs38hgjqa9kxlapcemcty4phxt8wpsxqrrsscqpf55kl28nmevxgyrv6fdtelr7eq9g0vecn7ruvhs4ewce237nhfwhxutxdutmcxfy4emzlyv4pk4dg2vdxgls2gml9fdgsxrctcgdm90spjx95c2"
+        ],
+        [
+          "description",
+          "{\"kind\":9734,\"created_at\":1739318602,\"content\":\"\",\"tags\":[[\"relays\",\"wss://relay.example.com\"],[\"amount\",\"21000000\"],[\"p\",\"6c9c0c7b0306d404835bb70c476bdacee520ef62a6abf473d1d425f48733199a\"],[\"a\",\"36787:6c9c0c7b0306d404835bb70c476bdacee520ef62a6abf473d1d425f48733199a:summer-nights\"],[\"k\",\"36787\"]],\"pubkey\":\"ff0fb49c0aaf8e16c2b20d6f300bd55f9630f0c7cc70d4fd0105dafe24752f94\",\"id\":\"4aaafd95d79fc4ee8f02337d1d319d714ff4824c11ae5eed4251979a7c79538d\",\"sig\":\"69171c70ce8da4384eac603c75355c80c1f1caafa8f657482085f653d66e071d9c3331a2f00ae5e4269a3f7f407656077379bfc6c9d06b202570856b65553916\"}"
+        ],
+        [
+          "preimage",
+          "36ca2930f45f4983e4ae686a2c78eaaa3a1b646b45c2d2a08cf5b29c428d00f5"
+        ]
+      ],
+      "pubkey": "179e7577688f662800ae7ab81a03421fc0588e4e857eecf319ee6b8fb0255b9d",
+      "id": "dc437eef2cc9d1e7dcbdbf6611c197afb27256933020331c1db10dfacacadff2",
+      "sig": "374e8ff8d54c52c8c8ad72070c78ca1a5f322bdcb0b078ac8c7326d5fffbf17a46ec0af14303821675608c34cad056401e62bc08147c83b352e49ecb8bdfc583"
+    }
+  },
+  {
+    "name": "replay",
+    "expect": "replay: receipt id already processed",
+    "receipt": {
+      "kind": 9735,
+      "created_at": 1739318510,
+      "content": "",
+      "tags": [
+        [
+          "p",
+          "6c9c0c7b0306d404835bb70c476bdacee520ef62a6abf473d1d425f48733199a"
+        ],
+        [
+          "e",
+          "ec90f1dc2d86ad6d5189ddc566b014d1ca565db7727e736819fc1b8399b02635"
+        ],
+        [
+          "a",
+          "36787:6c9c0c7b0306d404835bb70c476bdacee520ef62a6abf473d1d425f48733199a:summer-nights"
+        ],
+        [
+          "k",
+          "36787"
+        ],
+        [
+          "P",
+          "ff0fb49c0aaf8e16c2b20d6f300bd55f9630f0c7cc70d4fd0105dafe24752f94"
+        ],
+        [
+          "bolt11",
+          "lnbcrt189u1pn6he89pp5pwacxh2nh6e9hvv7szcwlg53j55fxhg7gy6lyr9hutk08fwju44shp5f3ly5cxzm47kcu0zsw3208r3cqvul0lwv027dn30lafhqgaygfmqxqrrsscqpf8nn6h0n3ctaa2g5g2wsl7n4p6auan0gx2m6u8cqylln88qr3te9kmxgezhurzwwutm33gm87exa75ff6ln9y9f8u9qvdajeklzly6fcpd3m2y4"
+        ],
+        [
+          "description",
+          "{\"kind\":9734,\"created_at\":1739318500,\"content\":\"\",\"tags\":[[\"relays\",\"wss://relay.example.com\"],[\"amount\",\"18900000\"],[\"lnurl\",\"lnurl1dp68gurn8ghj7urp0yhx27rpd4cxcefwvdhk6tewwajkcmpdddhx7amw9akxuatjd3cz7ctjw35hxaqn6xjh9\"],[\"p\",\"6c9c0c7b0306d404835bb70c476bdacee520ef62a6abf473d1d425f48733199a\"],[\"a\",\"36787:6c9c0c7b0306d404835bb70c476bdacee520ef62a6abf473d1d425f48733199a:summer-nights\"],[\"e\",\"ec90f1dc2d86ad6d5189ddc566b014d1ca565db7727e736819fc1b8399b02635\"],[\"k\",\"36787\"]],\"pubkey\":\"ff0fb49c0aaf8e16c2b20d6f300bd55f9630f0c7cc70d4fd0105dafe24752f94\",\"id\":\"039e55188217548f2034125051e557341c49bbd15b1e1bdd66c0a503a1e5f7ec\",\"sig\":\"7aa367e2d3cb08c5f23e39659a201752e3cc24274f174fcd1bf7db61a875350c729cfdc69195c719c5ade5a05b78c4e246d567ea7b3c720928e2162565631dd5\"}"
+        ],
+        [
+          "preimage",
+          "3a3393dd2a5295e815aa7e7a61f8c8fdb823efbfc7c95fe6b2b28aaebbac0f82"
+        ]
+      ],
+      "pubkey": "4b13524c795a45c02ea1a4c18dc9839a515f62d157f3491fbec48c16d5d9cd26",
+      "id": "5ff552addf4f7236153a195ac6debf04625e2d8ecc11a160f6a26ebbe24ba3de",
+      "sig": "891ad87ff6c48574a2b881a5c130f4418c7f573ecbb884faeb9aca774695c25998ab4cb7dadbf2f471916a1fa957d9f2a773a4422da2b8508b5cb5569cfac765"
+    }
+  }
+]
