@@ -133,3 +133,9 @@ Mutation check: disabling the signer check or the amount check makes the corresp
 - **Albums/releases** (`price` on a release with `a`-tagged tracks), multi-currency prices, IPFS/Arweave fallbacks
   (only http(s) fallbacks are fetched), refunds of partial credit, and a GUI/player are not implemented.
 - The dev relay/Blossom/LNURL servers are for testing only (no rate limits, no auth on reads, no persistence guarantees).
+
+## Support this project
+
+Donations to support ₿Muse development are welcome in bitcoin.
+
+`bc1qd0078kuvf0dtd5p6qzhtnn6rvqrqhrmpw8eqsr`
