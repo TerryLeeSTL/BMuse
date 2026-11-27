@@ -2,6 +2,8 @@
 
 ₿Muse is paid music on Nostr. An artist publishes a `kind:36787` track whose full audio is stored as an AES-256-GCM ciphertext on Blossom; a buyer pays with NIP-57 zaps (including zap splits); and a seller, after verifying those receipts, delivers a `kind:3090` Access Grant inside a NIP-59 gift wrap so the buyer can decrypt the file. The protocol draft is [nostr-protocol/nips#2149](https://github.com/nostr-protocol/nips/pull/2149).
 
+New here? Read the [₿Muse operation and flow explainer (PDF)](docs/BMuse-Operation-and-Flow.pdf), a plain-language walkthrough with diagrams.
+
 **Status: reference implementation, uses a mock Lightning server, not production.**
 
 License: MIT. Copyright 2026 TerryLeeSTL. See [LICENSE](LICENSE).
